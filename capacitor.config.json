@@ -1,0 +1,11 @@
+{
+ "appId": "com.mylittlebudget.app",
+ "appName": "My Little Budget",
+ "webDir": "www",
+ "server": {
+  "androidScheme": "https"
+ },
+ "ios": {
+  "contentInset": "always"
+ }
+}
